@@ -33,6 +33,7 @@ Sometimes additional steps need to be taken when you upgrade to specific version
    ```
 
 # Upgrade Postgres Container
+For minor releases you can just bump the container image tag (e.g. 12.15 to 12.16). These steps are for major releases (e.g. 12.15 to 13.0). When upgrading it is recommended not to skip over major versions (i.e., if you want to go from 10.15 to 13.0, first upgrade to 11.0, then upgrade to 12.0, then 13.0).
 
 1. **Stop the Docker Compose services**
    ```bash
