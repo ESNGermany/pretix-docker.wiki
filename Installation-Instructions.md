@@ -15,7 +15,7 @@ Installing and managing pretix, still requires some Linux experience to get it r
 
 3. **Set up Cronjob for pretix Jobs:**
    ```bash
-  15,45 * * * * /usr/bin/docker exec pretix pretix cron
+   15,45 * * * * /usr/bin/docker exec pretix pretix cron
    ```
 # Plugin Installation Instructions
 
