@@ -1,15 +1,19 @@
-# 1. Create the Folder structure
-```
- mkdir data
- mkdir pretix
- mkdir db
- chown -R 15371:15371 pretix
- chown -R 15371:15371 data
-```
+Installing and managing pretix, still requires some Linux experience to get it right. If you’re not feeling comfortable managing a Linux server, check out the hosting and service offers at [pretix.eu](https://pretix.eu/).
 
-# 2. Run the Docker compose file
-`docker compose up -d`
+# Install Instructions
 
-# 3. Create a new cronjob to run the internal pretix jobs
-`15,45 * * * * /usr/bin/docker exec pretix_app pretix cron`
+1. **Create Directories and Set Directory Permissions**
+   ```bash
+   mkdir data pretix
+   chown -R 15371:15371 pretix data
+   ```
 
+2. **Run Docker Compose:**
+   ```bash
+   docker compose up -d
+   ```
+
+3. **Set up Cronjob for pretix Jobs:**
+   ```bash
+   15,45 * * * * /usr/bin/docker exec pretix pretix cron
+   ```
