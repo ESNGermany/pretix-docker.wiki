@@ -15,7 +15,8 @@ Installing and managing pretix, still requires some Linux experience to get it r
 
 3. **Set up Cronjob for pretix Jobs:**
    ```bash
-
+  15,45 * * * * /usr/bin/docker exec pretix pretix cron
+   ```
 # Plugin Installation Instructions
 
 1. **Explore Pretix Marketplace and Choose Plugins:**
@@ -43,6 +44,4 @@ Replace `<plugin-name>` with your chosen plugin
 4. **Restart the Docker Compose Serivces**
    ```bash
    docker compose up -d
-   ```
-   15,45 * * * * /usr/bin/docker exec pretix pretix cron
    ```
