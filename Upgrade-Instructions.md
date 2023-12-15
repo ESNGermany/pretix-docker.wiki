@@ -1,4 +1,4 @@
-# Upgrade Pretix
+# Pretix Upgrade Instructions
 
 Pretix receives regular feature and bugfix updates, and it's highly encouraged to always update to the latest version for maximum quality and security. Updates are announced on the Pretix blog. You can also subscribe to their newsletter to receive these updates via mail [Pretix Blog](https://pretix.eu/about/en/blog/).
 
