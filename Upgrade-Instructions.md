@@ -72,4 +72,5 @@ For minor releases you can just bump the container image tag (e.g. 12.15 to 12.1
      docker-compose up -d
      ```
 
-
+# Upgrade Redis
+A redis server is configured, pretix can use it for locking, caching and session storage to speed up various operations. There shouldn't be any problems upgrading this because it deals with non persistent data. Nonetheless, create backups of your Database just in case
