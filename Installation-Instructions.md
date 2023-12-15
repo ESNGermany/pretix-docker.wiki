@@ -1,6 +1,6 @@
 Installing and managing pretix, still requires some Linux experience to get it right. If you’re not feeling comfortable managing a Linux server, check out the hosting and service offers at [pretix.eu](https://pretix.eu/).
 
-# Install Instructions
+# Installation Instructions
 
 1. **Create Directories and Set Directory Permissions**
    ```bash
@@ -16,7 +16,7 @@ Installing and managing pretix, still requires some Linux experience to get it r
 3. **Set up Cronjob for pretix Jobs:**
    ```bash
 
-# Install Plugins
+# Plugin Installation Instructions
 
 1. **Explore Pretix Marketplace and Choose Plugins:**
 
