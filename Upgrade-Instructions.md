@@ -24,7 +24,7 @@ Sometimes additional steps need to be taken when you upgrade to specific version
 
 4. **Start the Docker Compose services:**
    ```bash
-   docker compose up
+   docker compose up -d
    ```
 
 5. **Execute the Pretix upgrade command inside the Pretix container:**
