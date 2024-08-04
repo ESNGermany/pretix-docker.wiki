@@ -12,19 +12,19 @@ Sometimes additional steps need to be taken when you upgrade to specific version
 
 1. **Stop the Docker Compose services:**
    ```bash
-   docker-compose down
+   docker compose down
    ```
 
 2. **Change the Pretix version in the Dockerfile.**
 
 3. **Build the Docker Compose services with the updated version** (use --no-cache to ensure a clean build):
    ```bash
-   docker-compose build --no-cache
+   docker compose build --no-cache
    ```
 
 4. **Start the Docker Compose services:**
    ```bash
-   docker-compose up
+   docker compose up
    ```
 
 5. **Execute the Pretix upgrade command inside the Pretix container:**
